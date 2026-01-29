@@ -1,0 +1,10 @@
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\bin\Debug\RandomiserForSoftMall.exe.config
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\bin\Debug\RandomiserForSoftMall.exe
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\bin\Debug\RandomiserForSoftMall.pdb
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.csproj.AssemblyReference.cache
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.Properties.Resources.resources
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.csproj.GenerateResource.cache
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.csproj.CoreCompileInputs.cache
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.exe
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.pdb
+C:\Users\Дима\source\repos\RandomiserForSoftMall\RandomiserForSoftMall\obj\Debug\RandomiserForSoftMall.MainForm.resources
